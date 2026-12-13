@@ -51,7 +51,7 @@ injects clean, separable typologies and, more to the point, has no legitimate
 high-throughput accounts. Real data has them everywhere, and they are the whole
 difficulty.
 
-## Results on real data (HI-Small)
+## Results on the IBM simulated dataset (HI-Small)
 
 Roughly 5.08 million transfers, a 0.177 percent laundering rate on the held-out tail,
 scored with the leakage-safe streaming features on a time split.
