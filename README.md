@@ -57,7 +57,7 @@ Evaluation reports what a review team can act on: transaction PR-AUC, precision 
 recall and value recovered under a fixed alert budget, and recall broken out per
 typology, since the model is strong on some and weak on others.
 
-## Results on real data (HI-Small)
+## Results on the IBM simulated dataset (HI-Small)
 
 Roughly 5.08 million transfers at a 0.177% laundering rate on the held-out tail. The full
 write-up is in [docs/aml_design.md](docs/aml_design.md); the short version follows.
